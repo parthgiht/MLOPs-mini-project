@@ -29,8 +29,8 @@ df = pd.read_csv('https://raw.githubusercontent.com/campusx-official/jupyter-mas
 
 
 
-# Data text preprocessing functions section 
-# Define text preprocessing function 
+
+# Define text preprocessing function section
 def lemmatization(text):
     """Lemmatization the text"""
     lemmatizer = WordNetLemmatizer()
